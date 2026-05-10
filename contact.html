@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Intellect Wealth</title>
+  <meta name="description" content="Book a free consultation with Intellect Wealth — Melbourne's independent financial adviser. Call 0401 224 753." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .contact-grid {
+      display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: start;
+      margin-top: 60px;
+    }
+    .contact-form-wrap { }
+    .form-label {
+      display: block; font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase;
+      color: var(--navy); margin-bottom: 8px; margin-top: 24px; font-weight: 500;
+    }
+    .form-label:first-child { margin-top: 0; }
+    .form-input, .form-select, .form-textarea {
+      width: 100%; padding: 14px 16px;
+      border: 1px solid var(--gray-light);
+      background: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px; color: var(--text);
+      outline: none; transition: border-color 0.2s;
+      appearance: none;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      border-color: var(--gold);
+    }
+    .form-textarea { height: 120px; resize: vertical; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-submit {
+      width: 100%; margin-top: 32px; padding: 16px;
+      background: var(--navy); color: var(--white);
+      border: none; cursor: pointer;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+      transition: background 0.3s;
+    }
+    .form-submit:hover { background: var(--gold); color: var(--navy); }
+    .form-note { font-size: 12px; color: var(--gray); margin-top: 12px; line-height: 1.6; }
+
+    .contact-info { display: flex; flex-direction: column; gap: 0; }
+    .contact-info-block {
+      padding: 32px 0; border-bottom: 1px solid var(--gray-light);
+    }
+    .contact-info-block:first-child { padding-top: 0; }
+    .contact-info-block:last-child { border-bottom: none; }
+    .cib-label {
+      font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 12px;
+    }
+    .cib-value {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px; color: var(--navy); margin-bottom: 6px;
+    }
+    .cib-sub { font-size: 14px; color: var(--gray); }
+    .cib-link { color: var(--navy); text-decoration: none; font-family: inherit; font-size: inherit; }
+    .cib-link:hover { color: var(--gold); }
+
+    .success-msg {
+      display: none; background: rgba(184,147,74,0.1);
+      border: 1px solid var(--gold); padding: 20px 24px;
+      color: var(--navy); font-size: 14px; margin-top: 20px;
+    }
+
+    @media (max-width: 900px) {
+      .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo">
+    <div class="nav-logo-mark">IW</div>
+    <div class="nav-logo-text">Intellect Wealth<span class="nav-logo-sub">Pty Ltd</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="nav-cta active">Book a Consultation</a></li>
+  </ul>
+  <div class="nav-hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-inner">
+    <div class="page-hero-eyebrow">Get In Touch</div>
+    <h1>Let's Start a<br><em>Conversation</em></h1>
+    <p class="page-hero-sub">Your first consultation is free and obligation-free. Tell us a little about your situation and we'll be in touch promptly.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="contact-form-wrap reveal">
+        <div class="section-label">Send an Enquiry</div>
+        <h2 class="section-h2" style="margin-bottom: 32px;">Book Your Free<br>Discovery Call</h2>
+
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div>
+              <label class="form-label" for="firstName">First Name</label>
+              <input class="form-input" type="text" id="firstName" name="firstName" placeholder="Guhan" required />
+            </div>
+            <div>
+              <label class="form-label" for="lastName">Last Name</label>
+              <input class="form-input" type="text" id="lastName" name="lastName" placeholder="Smith" required />
+            </div>
+          </div>
+          <label class="form-label" for="email">Email Address</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="you@email.com" required />
+          <label class="form-label" for="phone">Phone Number</label>
+          <input class="form-input" type="tel" id="phone" name="phone" placeholder="04XX XXX XXX" />
+          <label class="form-label" for="topic">I'm interested in</label>
+          <select class="form-select" id="topic" name="topic">
+            <option value="">— Please select —</option>
+            <option>Retirement Planning</option>
+            <option>Superannuation Strategy</option>
+            <option>Investment Portfolio</option>
+            <option>Insurance &amp; Protection</option>
+            <option>Tax Strategies</option>
+            <option>Estate Planning</option>
+            <option>General Financial Advice</option>
+          </select>
+          <label class="form-label" for="message">Tell us about your situation</label>
+          <textarea class="form-textarea" id="message" name="message" placeholder="A brief overview of your financial goals or questions…"></textarea>
+          <button type="submit" class="form-submit">Submit Enquiry</button>
+          <p class="form-note">&#128274; Your information is kept strictly confidential and will only be used to respond to your enquiry. We never share your personal details with third parties.</p>
+        </form>
+        <div class="success-msg" id="successMsg">
+          &#10003; &nbsp;Thank you for your enquiry. Guhan will be in touch within 1 business day.
+        </div>
+      </div>
+
+      <div class="contact-info reveal">
+        <div class="contact-info-block">
+          <div class="cib-label">Direct Phone</div>
+          <div class="cib-value"><a class="cib-link" href="tel:0401224753">0401 224 753</a></div>
+          <div class="cib-sub">Monday – Friday, 9am – 5pm AEST</div>
+        </div>
+        <div class="contact-info-block">
+          <div class="cib-label">Email</div>
+          <div class="cib-value" style="font-size:17px;"><a class="cib-link" href="mailto:Guhan.Punniakotti@IntellectWealth.com.au">Guhan.Punniakotti<br>@IntellectWealth.com.au</a></div>
+          <div class="cib-sub">We aim to respond within 1 business day</div>
+        </div>
+        <div class="contact-info-block">
+          <div class="cib-label">Office Location</div>
+          <div class="cib-value">Melbourne, VIC 3023</div>
+          <div class="cib-sub">Western Suburbs, Victoria, Australia<br>Meetings available in-person or via video call.</div>
+        </div>
+        <div class="contact-info-block">
+          <div class="cib-label">Adviser</div>
+          <div class="cib-value">Guhan Punniakotti</div>
+          <div class="cib-sub">Director | BSc (Math), GradDip FP, Adv. Dip FS (FP)<br>AFSL Authorised Representative</div>
+        </div>
+        <div class="contact-info-block" style="background: var(--navy); padding: 28px; margin-top: 24px; border: none;">
+          <div class="cib-label" style="color: var(--gold);">Regulatory Verification</div>
+          <div style="font-size: 13px; color: rgba(255,255,255,0.55); line-height: 1.75;">
+            ABN: 70 640 680 995<br>
+            AFS Licence: 523297<br>
+            Registered: 04 May 2020<br><br>
+            <a href="https://www.asic.gov.au" target="_blank" style="color: var(--gold); font-size: 12px; letter-spacing: 1px;">Verify on ASIC Register &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-logo">Intellect Wealth</div>
+      <p class="footer-brand-desc">Independent, ASIC-licensed financial advice for individuals and families across Melbourne and Victoria.</p>
+      <div class="footer-contact-item">&#128222; <a href="tel:0401224753">0401 224 753</a></div>
+      <div class="footer-contact-item">&#9993; <a href="mailto:Guhan.Punniakotti@IntellectWealth.com.au">Guhan.Punniakotti@IntellectWealth.com.au</a></div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigate</div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Compliance</div>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+      </ul>
+    </div>
+    <div></div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-legal"><strong style="color:rgba(255,255,255,0.6)">General Advice Warning:</strong> Any information provided is general in nature and does not consider your personal financial situation. Intellect Wealth Pty Ltd (ABN 70 640 680 995) holds AFS Licence 523297.</p>
+    <p class="footer-copy">&copy; 2024 Intellect Wealth Pty Ltd</p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  document.getElementById('contactForm').style.display = 'none';
+  document.getElementById('successMsg').style.display = 'block';
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Intellect Wealth</title>
+  <meta name="description" content="About Guhan Punniakotti and Intellect Wealth Pty Ltd — ASIC-licensed financial advisers in Melbourne." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .adviser-section {
+      display: grid; grid-template-columns: 1fr 1.4fr; gap: 80px; align-items: start;
+      margin-top: 60px;
+    }
+    .adviser-card {
+      background: var(--navy); padding: 48px 40px; color: var(--white);
+      position: sticky; top: 100px;
+    }
+    .adviser-initials {
+      width: 80px; height: 80px;
+      border: 1.5px solid var(--gold);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px; color: var(--gold); margin-bottom: 28px;
+    }
+    .adviser-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px; font-weight: 400; color: var(--white);
+      margin-bottom: 6px;
+    }
+    .adviser-title { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 28px; }
+    .adviser-quals { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .adviser-quals li {
+      display: flex; align-items: baseline; gap: 12px;
+      font-size: 14px; color: rgba(255,255,255,0.65);
+      padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .adviser-quals li:last-child { border-bottom: none; }
+    .adviser-quals li::before { content: '◆'; color: var(--gold); font-size: 8px; flex-shrink: 0; }
+    .adviser-contact { margin-top: 28px; display: flex; flex-direction: column; gap: 10px; }
+    .adviser-contact a { color: var(--gold-light); font-size: 14px; text-decoration: none; }
+    .adviser-contact a:hover { text-decoration: underline; }
+
+    .about-body { display: flex; flex-direction: column; gap: 48px; }
+    .about-block {}
+    .about-h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px; font-weight: 500; color: var(--navy);
+      margin-bottom: 16px; padding-bottom: 16px;
+      border-bottom: 1px solid var(--gray-light);
+    }
+    .about-p { color: var(--gray); font-size: 15px; line-height: 1.85; margin-bottom: 16px; }
+
+    .values-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 60px; }
+    .value-card { background: var(--white); padding: 36px; border-left: 3px solid var(--gold); }
+    .value-title {
+      font-family: 'Cormorant Garamond', serif; font-size: 20px; color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .value-text { font-size: 14px; color: var(--gray); line-height: 1.75; }
+
+    @media (max-width: 900px) {
+      .adviser-section { grid-template-columns: 1fr; }
+      .adviser-card { position: static; }
+      .values-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo">
+    <div class="nav-logo-mark">IW</div>
+    <div class="nav-logo-text">Intellect Wealth<span class="nav-logo-sub">Pty Ltd</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="contact.html" class="nav-cta">Book a Consultation</a></li>
+  </ul>
+  <div class="nav-hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-inner">
+    <div class="page-hero-eyebrow">About Us</div>
+    <h1>Intellect, <em>Integrity,</em><br>Independence.</h1>
+    <p class="page-hero-sub">A Melbourne-based firm dedicated to giving Australians the financial clarity they deserve.</p>
+  </div>
+</div>
+
+<!-- Adviser profile + body -->
+<section class="section">
+  <div class="section-inner">
+    <div class="adviser-section">
+      <div class="adviser-card reveal">
+        <div class="adviser-initials">GP</div>
+        <div class="adviser-name">Guhan Punniakotti</div>
+        <div class="adviser-title">Director &amp; Financial Adviser</div>
+        <ul class="adviser-quals">
+          <li>BSc (Mathematics)</li>
+          <li>Graduate Diploma in Financial Planning</li>
+          <li>Advanced Diploma of Financial Services (FP)</li>
+          <li>AFSL Authorised Representative</li>
+          <li>ASIC Registered Adviser</li>
+        </ul>
+        <div class="adviser-contact">
+          <a href="tel:0401224753">&#128222; 0401 224 753</a>
+          <a href="mailto:Guhan.Punniakotti@IntellectWealth.com.au">&#9993; Guhan.Punniakotti@IntellectWealth.com.au</a>
+        </div>
+      </div>
+      <div class="about-body">
+        <div class="about-block reveal">
+          <h3 class="about-h3">About Intellect Wealth</h3>
+          <p class="about-p">Intellect Wealth Pty Ltd was established in May 2020 with a single purpose: to provide genuinely independent, high-quality financial advice to individuals and families across Melbourne and Victoria.</p>
+          <p class="about-p">We believe that great financial advice changes lives — but only when it's built on trust, transparency, and a deep understanding of each client's unique situation. That's the standard we hold ourselves to.</p>
+          <p class="about-p">As an Australian Financial Services Licensee (AFSL 523297), we are authorised and regulated by ASIC to advise on securities and superannuation products. We operate with complete independence — our recommendations are never influenced by product commissions or institutional affiliations.</p>
+        </div>
+        <div class="about-block reveal">
+          <h3 class="about-h3">About Guhan Punniakotti</h3>
+          <p class="about-p">Guhan brings a rare combination of analytical rigour and genuine client empathy to financial planning. With a Bachelor of Science in Mathematics, he approaches financial modelling with precision — building projections and strategies grounded in real data.</p>
+          <p class="about-p">Complementing his quantitative background, Guhan holds a Graduate Diploma in Financial Planning and an Advanced Diploma of Financial Services, ensuring his technical advice meets the highest professional standards.</p>
+          <p class="about-p">Having worked with clients from diverse backgrounds — from young professionals buying their first home to retirees optimising their drawdown strategies — Guhan's greatest strength is translating complex financial concepts into clear, actionable plans.</p>
+          <p class="about-p">Based in Melbourne's western suburbs, he is passionate about making sophisticated financial advice accessible to everyday Australians — not just the wealthy few.</p>
+        </div>
+        <div class="about-block reveal">
+          <h3 class="about-h3">Regulatory Information</h3>
+          <p class="about-p">Intellect Wealth Pty Ltd is registered with the Australian Business Register and regulated by the Australian Securities and Investments Commission (ASIC). Our licence authorises us to deal in and advise on financial products including securities and superannuation.</p>
+          <p class="about-p">Clients can verify our registration at any time through the ASIC Financial Advisers Register or the Australian Business Register.</p>
+          <div style="display:flex; flex-wrap:wrap; gap: 12px; margin-top: 20px;">
+            <span style="background:var(--gold-pale); color:var(--navy); padding: 8px 16px; font-size: 12px; letter-spacing: 1px;">ABN 70 640 680 995</span>
+            <span style="background:var(--gold-pale); color:var(--navy); padding: 8px 16px; font-size: 12px; letter-spacing: 1px;">AFSL 523297</span>
+            <span style="background:var(--gold-pale); color:var(--navy); padding: 8px 16px; font-size: 12px; letter-spacing: 1px;">Active since 04 May 2020</span>
+            <span style="background:var(--gold-pale); color:var(--navy); padding: 8px 16px; font-size: 12px; letter-spacing: 1px;">VIC 3023</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Values -->
+<section class="section" style="background:var(--white); padding-top: 0;">
+  <div class="section-inner">
+    <div class="section-label reveal">Our Values</div>
+    <h2 class="section-h2 reveal">The Principles Behind<br>Everything We Do</h2>
+    <div class="values-grid">
+      <div class="value-card reveal">
+        <div class="value-title">Independence</div>
+        <p class="value-text">We are not aligned to any product provider or institution. Every recommendation is made purely on merit and your best interests.</p>
+      </div>
+      <div class="value-card reveal">
+        <div class="value-title">Transparency</div>
+        <p class="value-text">Fees are disclosed upfront. You always know what you're paying for and why — no hidden charges, no surprises.</p>
+      </div>
+      <div class="value-card reveal">
+        <div class="value-title">Rigour</div>
+        <p class="value-text">Financial decisions deserve careful analysis. We model scenarios, stress-test assumptions, and explain our reasoning clearly.</p>
+      </div>
+      <div class="value-card reveal">
+        <div class="value-title">Long-Term Partnership</div>
+        <p class="value-text">We aim to build relationships that last decades — adapting your plan as life evolves, not just delivering a document and moving on.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <h2>Ready to Meet Guhan?</h2>
+  <p>Book a free, no-obligation discovery call and find out how we can help you achieve your financial goals.</p>
+  <a href="contact.html" class="btn-dark">Book a Free Consultation</a>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-logo">Intellect Wealth</div>
+      <p class="footer-brand-desc">Independent, ASIC-licensed financial advice for individuals and families across Melbourne and Victoria.</p>
+      <div class="footer-contact-item">&#128222; <a href="tel:0401224753">0401 224 753</a></div>
+      <div class="footer-contact-item">&#9993; <a href="mailto:Guhan.Punniakotti@IntellectWealth.com.au">Guhan.Punniakotti@IntellectWealth.com.au</a></div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigate</div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Compliance</div>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+        <li><a href="https://www.asic.gov.au" target="_blank">ASIC Register</a></li>
+      </ul>
+    </div>
+    <div></div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-legal"><strong style="color:rgba(255,255,255,0.6)">General Advice Warning:</strong> Any information provided is general in nature and does not consider your personal financial situation. Intellect Wealth Pty Ltd (ABN 70 640 680 995) holds AFS Licence 523297.</p>
+    <p class="footer-copy">&copy; 2024 Intellect Wealth Pty Ltd</p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

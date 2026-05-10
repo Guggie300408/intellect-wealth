@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Intellect Wealth</title>
+  <meta name="description" content="Comprehensive financial planning services including retirement, superannuation, investments, insurance and estate planning." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .services-detail-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
+      background: var(--gray-light); margin-top: 60px;
+    }
+    .services-detail-card {
+      background: var(--white); padding: 56px 48px;
+      position: relative; overflow: hidden;
+    }
+    .services-detail-card::before {
+      content: attr(data-num);
+      position: absolute; right: 32px; top: 24px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 80px; font-weight: 300; color: rgba(184,147,74,0.07);
+      line-height: 1;
+    }
+    .sdc-icon { font-size: 24px; margin-bottom: 24px; }
+    .sdc-h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px; font-weight: 500; color: var(--navy);
+      margin-bottom: 16px;
+    }
+    .sdc-p { color: var(--gray); font-size: 14px; line-height: 1.8; margin-bottom: 20px; }
+    .sdc-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .sdc-list li {
+      font-size: 13px; color: var(--text);
+      display: flex; align-items: baseline; gap: 10px;
+    }
+    .sdc-list li::before { content: '—'; color: var(--gold); flex-shrink: 0; }
+
+    .process-section { padding: 100px 5%; background: var(--navy); }
+    .process-steps {
+      display: grid; grid-template-columns: repeat(4,1fr); gap: 0;
+      margin-top: 60px; position: relative;
+    }
+    .process-steps::before {
+      content: ''; position: absolute;
+      top: 36px; left: 12%; right: 12%; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(184,147,74,0.3), transparent);
+    }
+    .process-step { text-align: center; padding: 0 20px; }
+    .process-num {
+      width: 72px; height: 72px; border: 1px solid rgba(184,147,74,0.3);
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 24px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px; color: var(--gold); font-weight: 300;
+      background: var(--navy); position: relative; z-index: 2;
+    }
+    .process-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px; color: var(--white); margin-bottom: 10px;
+    }
+    .process-text { font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.7; }
+
+    @media (max-width: 900px) {
+      .services-detail-grid { grid-template-columns: 1fr; }
+      .process-steps { grid-template-columns: 1fr 1fr; gap: 40px; }
+      .process-steps::before { display: none; }
+    }
+    @media (max-width: 560px) {
+      .process-steps { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo">
+    <div class="nav-logo-mark">IW</div>
+    <div class="nav-logo-text">Intellect Wealth<span class="nav-logo-sub">Pty Ltd</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="nav-cta">Book a Consultation</a></li>
+  </ul>
+  <div class="nav-hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-inner">
+    <div class="page-hero-eyebrow">Our Services</div>
+    <h1>Comprehensive Financial<br><em>Planning &amp; Advice</em></h1>
+    <p class="page-hero-sub">From superannuation to retirement income, we build strategies that work for your life — not a template.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-label reveal">What We Do</div>
+    <h2 class="section-h2 reveal">Every Service, Built Around You</h2>
+    <p class="section-p reveal">We take a holistic view of your financial life, identifying opportunities and risks across every area — so nothing falls through the cracks.</p>
+
+    <div class="services-detail-grid">
+      <div class="services-detail-card reveal" data-num="01">
+        <div class="sdc-icon">&#9670;</div>
+        <h3 class="sdc-h3">Retirement Planning</h3>
+        <p class="sdc-p">We help you define what retirement looks like for you — and build a financial plan to get there. Whether you're decades away or approaching retirement now, we model scenarios and make your goal concrete.</p>
+        <ul class="sdc-list">
+          <li>Retirement income projections &amp; gap analysis</li>
+          <li>Transition to retirement strategies</li>
+          <li>Account-based pension structuring</li>
+          <li>Age Pension eligibility optimisation</li>
+        </ul>
+      </div>
+      <div class="services-detail-card reveal" data-num="02">
+        <div class="sdc-icon">&#9650;</div>
+        <h3 class="sdc-h3">Superannuation Strategy</h3>
+        <p class="sdc-p">Super is the backbone of most Australians' retirement savings. We help you choose the right fund, maximise contributions, and plan for the most tax-effective drawdown.</p>
+        <ul class="sdc-list">
+          <li>Fund selection &amp; comparison</li>
+          <li>Salary sacrifice &amp; voluntary contributions</li>
+          <li>SMSF establishment &amp; guidance</li>
+          <li>Spouse contribution strategies</li>
+        </ul>
+      </div>
+      <div class="services-detail-card reveal" data-num="03">
+        <div class="sdc-icon">&#9632;</div>
+        <h3 class="sdc-h3">Investment Portfolio Management</h3>
+        <p class="sdc-p">We construct diversified, evidence-based portfolios aligned to your risk appetite and return objectives — inside and outside of super.</p>
+        <ul class="sdc-list">
+          <li>Risk profiling &amp; asset allocation</li>
+          <li>Managed fund &amp; ETF selection</li>
+          <li>Direct share portfolios</li>
+          <li>Regular portfolio reviews &amp; rebalancing</li>
+        </ul>
+      </div>
+      <div class="services-detail-card reveal" data-num="04">
+        <div class="sdc-icon">&#9633;</div>
+        <h3 class="sdc-h3">Insurance &amp; Risk Protection</h3>
+        <p class="sdc-p">Financial security isn't just about growing wealth — it's about protecting it. We review your existing cover and recommend appropriate personal insurance.</p>
+        <ul class="sdc-list">
+          <li>Life insurance analysis</li>
+          <li>Income protection cover</li>
+          <li>Total &amp; Permanent Disability (TPD)</li>
+          <li>Trauma / critical illness cover</li>
+        </ul>
+      </div>
+      <div class="services-detail-card reveal" data-num="05">
+        <div class="sdc-icon">&#9651;</div>
+        <h3 class="sdc-h3">Tax Effective Strategies</h3>
+        <p class="sdc-p">Working closely with your accountant, we identify legal strategies to reduce your overall tax liability and improve after-tax returns.</p>
+        <ul class="sdc-list">
+          <li>Salary packaging advice</li>
+          <li>Negative gearing structures</li>
+          <li>Capital gains tax planning</li>
+          <li>Family trust considerations</li>
+        </ul>
+      </div>
+      <div class="services-detail-card reveal" data-num="06">
+        <div class="sdc-icon">&#9671;</div>
+        <h3 class="sdc-h3">Estate &amp; Legacy Planning</h3>
+        <p class="sdc-p">Ensure your wealth passes to the right people, in the right way, with minimal tax and legal complexity. We coordinate with estate planning solicitors to implement robust structures.</p>
+        <ul class="sdc-list">
+          <li>Beneficiary nomination reviews</li>
+          <li>Testamentary trust guidance</li>
+          <li>Powers of attorney considerations</li>
+          <li>Intergenerational wealth transfer</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Process -->
+<section class="process-section">
+  <div class="section-inner">
+    <div class="section-label reveal">How It Works</div>
+    <h2 class="section-h2 light reveal">Our Four-Step<br><em>Advisory Process</em></h2>
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="process-num">1</div>
+        <div class="process-title">Discovery Meeting</div>
+        <p class="process-text">A free, no-obligation conversation to understand your financial situation, goals, and concerns.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">2</div>
+        <div class="process-title">Strategy Development</div>
+        <p class="process-text">We research, model, and develop a personalised Statement of Advice (SOA) for your circumstances.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">3</div>
+        <div class="process-title">Implementation</div>
+        <p class="process-text">We implement the agreed recommendations and handle the administrative work on your behalf.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">4</div>
+        <div class="process-title">Ongoing Review</div>
+        <p class="process-text">Regular review meetings ensure your plan adapts to life changes and market conditions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <h2>Find the Right Strategy for Your Situation</h2>
+  <p>Book a free initial consultation — no obligation, no jargon, just honest advice.</p>
+  <a href="contact.html" class="btn-dark">Get Started Today</a>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-logo">Intellect Wealth</div>
+      <p class="footer-brand-desc">Independent, ASIC-licensed financial advice for individuals and families across Melbourne and Victoria.</p>
+      <div class="footer-contact-item">&#128222; <a href="tel:0401224753">0401 224 753</a></div>
+      <div class="footer-contact-item">&#9993; <a href="mailto:Guhan.Punniakotti@IntellectWealth.com.au">Guhan.Punniakotti@IntellectWealth.com.au</a></div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigate</div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Compliance</div>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+        <li><a href="https://www.asic.gov.au" target="_blank">ASIC Register</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Licences</div>
+      <ul class="footer-links">
+        <li><a href="#">ABN 70 640 680 995</a></li>
+        <li><a href="#">AFSL 523297</a></li>
+        <li><a href="#">VIC 3023</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-legal"><strong style="color:rgba(255,255,255,0.6)">General Advice Warning:</strong> Any information provided is general in nature and does not consider your personal financial situation. Intellect Wealth Pty Ltd (ABN 70 640 680 995) holds AFS Licence 523297.</p>
+    <p class="footer-copy">&copy; 2024 Intellect Wealth Pty Ltd</p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
